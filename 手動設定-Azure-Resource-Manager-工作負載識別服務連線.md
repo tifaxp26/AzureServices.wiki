@@ -5,7 +5,7 @@
 
 ## 組織B 訂閱帳戶 授權 
 角色: 參與者
-<img width="1246" height="399" alt="image" src="https://github.com/user-attachments/assets/b05992b4-fbc4-40bf-9b41-1dc96d6cb79e" />
+<img width="1246" height="399" alt="image" src="https://github.com/user-attachments/assets/1ac03a7f-d62b-40c4-9ed0-194200da52c2" />
 
 在 Portal 切換目錄
 <img width="1254" height="610" alt="image" src="https://github.com/user-attachments/assets/f78b4056-91a8-4b22-8183-db855e872af8" />
